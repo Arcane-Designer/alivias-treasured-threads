@@ -200,7 +200,7 @@
             "images/uploads/christmas-tree-truck-2-mwu3euokojl.jpg",
             "images/uploads/listing-mwhi5c18szl.jpg"
           ],
-          "sold": false,
+          "sold": true,
           "theme": "Christmas",
           "tag": "in-person"
         },
@@ -221,7 +221,7 @@
           "images": [
             "images/uploads/snow-fairy-mwu3fd22bhq.jpg"
           ],
-          "sold": false,
+          "sold": true,
           "theme": "Winter",
           "tag": "in-person"
         },
@@ -496,7 +496,7 @@
           "images": [
             "images/uploads/listing-mupucm2vjul.jpg"
           ],
-          "sold": false,
+          "sold": true,
           "theme": "",
           "tag": "in-person"
         },
