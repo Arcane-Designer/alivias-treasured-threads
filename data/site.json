@@ -1085,9 +1085,9 @@
           "images": [
             "images/uploads/christmas-tree-mwu3hmka9gi.jpg"
           ],
-          "sold": false,
+          "sold": true,
           "theme": "Christmas",
-          "tag": ""
+          "tag": "in-person"
         },
         {
           "id": "l-mtdcjtj307ii",
